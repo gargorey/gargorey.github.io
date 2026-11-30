@@ -1,0 +1,229 @@
+{
+  "storeName": "Demo Optics",
+  "products": [
+    {
+      "id": "classic",
+      "name": "Classic",
+      "category": "glasses",
+      "modelUrl": "models/glasses-classic.glb",
+      "fit": {
+        "scale": 1,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0.35
+        },
+        "pitchDeg": 0
+      },
+      "variants": [
+        {
+          "id": "black",
+          "name": "Black",
+          "swatch": "#111114",
+          "materials": {
+            "frame": {
+              "color": "#0d0d0f"
+            },
+            "lens": {
+              "color": "#1a1d22",
+              "opacity": 0.82
+            }
+          }
+        },
+        {
+          "id": "tortoise",
+          "name": "Havana brown",
+          "swatch": "#6b3a1c",
+          "materials": {
+            "frame": {
+              "color": "#5a3418",
+              "roughness": 0.3
+            },
+            "lens": {
+              "color": "#3b2a1a",
+              "opacity": 0.78
+            }
+          }
+        },
+        {
+          "id": "navy",
+          "name": "Navy",
+          "swatch": "#1d2a44",
+          "materials": {
+            "frame": {
+              "color": "#1d2a44"
+            },
+            "lens": {
+              "color": "#1f2a3a",
+              "opacity": 0.8
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "round",
+      "name": "Round",
+      "category": "glasses",
+      "modelUrl": "models/glasses-round.glb",
+      "fit": {
+        "scale": 1,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0.35
+        },
+        "pitchDeg": 0
+      },
+      "variants": [
+        {
+          "id": "gold",
+          "name": "Gold",
+          "swatch": "#c9a45c",
+          "materials": {
+            "frame": {
+              "color": "#c9a45c",
+              "metalness": 1,
+              "roughness": 0.4
+            },
+            "lens": {
+              "color": "#3b2a1a",
+              "opacity": 0.7
+            }
+          }
+        },
+        {
+          "id": "silver",
+          "name": "Silver",
+          "swatch": "#c0c0c5",
+          "materials": {
+            "frame": {
+              "color": "#c0c0c5",
+              "metalness": 1,
+              "roughness": 0.4
+            },
+            "lens": {
+              "color": "#2c3a2c",
+              "opacity": 0.75
+            }
+          }
+        },
+        {
+          "id": "rose-gold",
+          "name": "Rose gold",
+          "swatch": "#d4a08a",
+          "materials": {
+            "frame": {
+              "color": "#d4a08a",
+              "metalness": 1,
+              "roughness": 0.4
+            },
+            "lens": {
+              "color": "#6b3d3d",
+              "opacity": 0.6
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "aviator",
+      "name": "Aviator",
+      "category": "glasses",
+      "modelUrl": "models/glasses-aviator.glb",
+      "fit": {
+        "scale": 1,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0.35
+        },
+        "pitchDeg": 0
+      },
+      "variants": [
+        {
+          "id": "silver-green",
+          "name": "Silver / green",
+          "swatch": "#b8b8bd",
+          "materials": {
+            "frame": {
+              "color": "#b8b8bd",
+              "metalness": 1,
+              "roughness": 0.4
+            },
+            "lens": {
+              "color": "#2c3a2c",
+              "opacity": 0.8
+            }
+          }
+        },
+        {
+          "id": "gold-brown",
+          "name": "Gold / brown",
+          "swatch": "#c9a45c",
+          "materials": {
+            "frame": {
+              "color": "#c9a45c",
+              "metalness": 1,
+              "roughness": 0.4
+            },
+            "lens": {
+              "color": "#4a3320",
+              "opacity": 0.78
+            }
+          }
+        },
+        {
+          "id": "black-grey",
+          "name": "Black / grey",
+          "swatch": "#222226",
+          "materials": {
+            "frame": {
+              "color": "#222226",
+              "metalness": 0.6,
+              "roughness": 0.35
+            },
+            "lens": {
+              "color": "#202226",
+              "opacity": 0.85
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "retro-photo",
+      "name": "Retro (photo)",
+      "category": "glasses",
+      "image": {
+        "url": "models/photo-retro-havana.png",
+        "widthMm": 141,
+        "bridgeY": 0.354
+      },
+      "fit": {
+        "scale": 1,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0.35
+        },
+        "pitchDeg": 0
+      },
+      "variants": [
+        {
+          "id": "havana",
+          "name": "Havana",
+          "swatch": "#7a4a22",
+          "materials": {}
+        },
+        {
+          "id": "cherry",
+          "name": "Cherry",
+          "swatch": "#8a1f2a",
+          "materials": {},
+          "imageUrl": "models/photo-retro-cherry.png"
+        }
+      ]
+    }
+  ]
+}
