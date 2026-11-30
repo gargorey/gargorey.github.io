@@ -1,0 +1,533 @@
+{
+  "storeName": "Demo Barbershop",
+  "products": [
+    {
+      "id": "classic",
+      "name": "Classic side part",
+      "category": "hair",
+      "image": {
+        "url": "models/hair-classic.png",
+        "widthMm": 220,
+        "bridgeY": 0.4935
+      },
+      "fit": {
+        "scale": 1,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "pitchDeg": 0
+      },
+      "variants": [
+        {
+          "id": "black",
+          "name": "Black",
+          "swatch": "#16120f",
+          "materials": {
+            "hair": {
+              "color": "#16120f"
+            }
+          }
+        },
+        {
+          "id": "dark-brown",
+          "name": "Dark brown",
+          "swatch": "#3a2416",
+          "materials": {
+            "hair": {
+              "color": "#3a2416"
+            }
+          }
+        },
+        {
+          "id": "chestnut",
+          "name": "Chestnut",
+          "swatch": "#6b3f22",
+          "materials": {
+            "hair": {
+              "color": "#6b3f22"
+            }
+          }
+        },
+        {
+          "id": "blonde",
+          "name": "Blonde",
+          "swatch": "#b08a55",
+          "materials": {
+            "hair": {
+              "color": "#b08a55"
+            }
+          }
+        },
+        {
+          "id": "grey",
+          "name": "Silver grey",
+          "swatch": "#8e8b88",
+          "materials": {
+            "hair": {
+              "color": "#8e8b88"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "buzz",
+      "name": "Buzz cut",
+      "category": "hair",
+      "image": {
+        "url": "models/hair-buzz.png",
+        "widthMm": 200,
+        "bridgeY": 0.4804
+      },
+      "fit": {
+        "scale": 1,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "pitchDeg": 0
+      },
+      "variants": [
+        {
+          "id": "black",
+          "name": "Black",
+          "swatch": "#16120f",
+          "materials": {
+            "hair": {
+              "color": "#16120f"
+            }
+          }
+        },
+        {
+          "id": "dark-brown",
+          "name": "Dark brown",
+          "swatch": "#3a2416",
+          "materials": {
+            "hair": {
+              "color": "#3a2416"
+            }
+          }
+        },
+        {
+          "id": "chestnut",
+          "name": "Chestnut",
+          "swatch": "#6b3f22",
+          "materials": {
+            "hair": {
+              "color": "#6b3f22"
+            }
+          }
+        },
+        {
+          "id": "blonde",
+          "name": "Blonde",
+          "swatch": "#b08a55",
+          "materials": {
+            "hair": {
+              "color": "#b08a55"
+            }
+          }
+        },
+        {
+          "id": "grey",
+          "name": "Silver grey",
+          "swatch": "#8e8b88",
+          "materials": {
+            "hair": {
+              "color": "#8e8b88"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "quiff",
+      "name": "Quiff",
+      "category": "hair",
+      "image": {
+        "url": "models/hair-quiff.png",
+        "widthMm": 210,
+        "bridgeY": 0.5413
+      },
+      "fit": {
+        "scale": 1,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "pitchDeg": 0
+      },
+      "variants": [
+        {
+          "id": "black",
+          "name": "Black",
+          "swatch": "#16120f",
+          "materials": {
+            "hair": {
+              "color": "#16120f"
+            }
+          }
+        },
+        {
+          "id": "dark-brown",
+          "name": "Dark brown",
+          "swatch": "#3a2416",
+          "materials": {
+            "hair": {
+              "color": "#3a2416"
+            }
+          }
+        },
+        {
+          "id": "chestnut",
+          "name": "Chestnut",
+          "swatch": "#6b3f22",
+          "materials": {
+            "hair": {
+              "color": "#6b3f22"
+            }
+          }
+        },
+        {
+          "id": "blonde",
+          "name": "Blonde",
+          "swatch": "#b08a55",
+          "materials": {
+            "hair": {
+              "color": "#b08a55"
+            }
+          }
+        },
+        {
+          "id": "grey",
+          "name": "Silver grey",
+          "swatch": "#8e8b88",
+          "materials": {
+            "hair": {
+              "color": "#8e8b88"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "long",
+      "name": "Long, centre part",
+      "category": "hair",
+      "image": {
+        "url": "models/hair-long.png",
+        "widthMm": 250,
+        "bridgeY": 0.2145
+      },
+      "fit": {
+        "scale": 1,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "pitchDeg": 0
+      },
+      "variants": [
+        {
+          "id": "black",
+          "name": "Black",
+          "swatch": "#16120f",
+          "materials": {
+            "hair": {
+              "color": "#16120f"
+            }
+          }
+        },
+        {
+          "id": "dark-brown",
+          "name": "Dark brown",
+          "swatch": "#3a2416",
+          "materials": {
+            "hair": {
+              "color": "#3a2416"
+            }
+          }
+        },
+        {
+          "id": "chestnut",
+          "name": "Chestnut",
+          "swatch": "#6b3f22",
+          "materials": {
+            "hair": {
+              "color": "#6b3f22"
+            }
+          }
+        },
+        {
+          "id": "blonde",
+          "name": "Blonde",
+          "swatch": "#b08a55",
+          "materials": {
+            "hair": {
+              "color": "#b08a55"
+            }
+          }
+        },
+        {
+          "id": "grey",
+          "name": "Silver grey",
+          "swatch": "#8e8b88",
+          "materials": {
+            "hair": {
+              "color": "#8e8b88"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "stubble",
+      "name": "Stubble",
+      "category": "beard",
+      "image": {
+        "url": "models/beard-stubble.png",
+        "widthMm": 180,
+        "bridgeY": 0.8875
+      },
+      "fit": {
+        "scale": 1,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "pitchDeg": 0
+      },
+      "variants": [
+        {
+          "id": "black",
+          "name": "Black",
+          "swatch": "#16120f",
+          "materials": {
+            "beard": {
+              "color": "#16120f"
+            }
+          }
+        },
+        {
+          "id": "dark-brown",
+          "name": "Dark brown",
+          "swatch": "#3a2416",
+          "materials": {
+            "beard": {
+              "color": "#3a2416"
+            }
+          }
+        },
+        {
+          "id": "ginger",
+          "name": "Ginger",
+          "swatch": "#8a4a24",
+          "materials": {
+            "beard": {
+              "color": "#8a4a24"
+            }
+          }
+        },
+        {
+          "id": "grey",
+          "name": "Grey",
+          "swatch": "#8e8b88",
+          "materials": {
+            "beard": {
+              "color": "#8e8b88"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "full-beard",
+      "name": "Full beard",
+      "category": "beard",
+      "image": {
+        "url": "models/beard-full.png",
+        "widthMm": 190,
+        "bridgeY": 0.778
+      },
+      "fit": {
+        "scale": 1,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "pitchDeg": 0
+      },
+      "variants": [
+        {
+          "id": "black",
+          "name": "Black",
+          "swatch": "#16120f",
+          "materials": {
+            "beard": {
+              "color": "#16120f"
+            }
+          }
+        },
+        {
+          "id": "dark-brown",
+          "name": "Dark brown",
+          "swatch": "#3a2416",
+          "materials": {
+            "beard": {
+              "color": "#3a2416"
+            }
+          }
+        },
+        {
+          "id": "ginger",
+          "name": "Ginger",
+          "swatch": "#8a4a24",
+          "materials": {
+            "beard": {
+              "color": "#8a4a24"
+            }
+          }
+        },
+        {
+          "id": "grey",
+          "name": "Grey",
+          "swatch": "#8e8b88",
+          "materials": {
+            "beard": {
+              "color": "#8e8b88"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "long-beard",
+      "name": "Long beard",
+      "category": "beard",
+      "image": {
+        "url": "models/beard-long.png",
+        "widthMm": 190,
+        "bridgeY": 0.5208
+      },
+      "fit": {
+        "scale": 1,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "pitchDeg": 0
+      },
+      "variants": [
+        {
+          "id": "black",
+          "name": "Black",
+          "swatch": "#16120f",
+          "materials": {
+            "beard": {
+              "color": "#16120f"
+            }
+          }
+        },
+        {
+          "id": "dark-brown",
+          "name": "Dark brown",
+          "swatch": "#3a2416",
+          "materials": {
+            "beard": {
+              "color": "#3a2416"
+            }
+          }
+        },
+        {
+          "id": "ginger",
+          "name": "Ginger",
+          "swatch": "#8a4a24",
+          "materials": {
+            "beard": {
+              "color": "#8a4a24"
+            }
+          }
+        },
+        {
+          "id": "grey",
+          "name": "Grey",
+          "swatch": "#8e8b88",
+          "materials": {
+            "beard": {
+              "color": "#8e8b88"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "goatee",
+      "name": "Goatee",
+      "category": "beard",
+      "image": {
+        "url": "models/beard-goatee.png",
+        "widthMm": 100,
+        "bridgeY": 0.8336
+      },
+      "fit": {
+        "scale": 1,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "pitchDeg": 0
+      },
+      "variants": [
+        {
+          "id": "black",
+          "name": "Black",
+          "swatch": "#16120f",
+          "materials": {
+            "beard": {
+              "color": "#16120f"
+            }
+          }
+        },
+        {
+          "id": "dark-brown",
+          "name": "Dark brown",
+          "swatch": "#3a2416",
+          "materials": {
+            "beard": {
+              "color": "#3a2416"
+            }
+          }
+        },
+        {
+          "id": "ginger",
+          "name": "Ginger",
+          "swatch": "#8a4a24",
+          "materials": {
+            "beard": {
+              "color": "#8a4a24"
+            }
+          }
+        },
+        {
+          "id": "grey",
+          "name": "Grey",
+          "swatch": "#8e8b88",
+          "materials": {
+            "beard": {
+              "color": "#8e8b88"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

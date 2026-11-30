@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#111111" />
+    <title>Barber Try-On Demo</title>
+    <script type="module" crossorigin src="./assets/main-BuKyVYtJ.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/main-BHyGMeM-.css">
+  </head>
+  <body data-catalog="barber.json">
+    <main class="app">
+      <section id="screen-start" class="panel">
+        <div class="card">
+          <p class="eyebrow"><span id="store-name"></span> · Virtual try-on</p>
+          <h1 id="headline">Try a haircut or beard before you get it</h1>
+          <p class="product"><strong id="product-name"></strong></p>
+          <button id="btn-start" class="btn-primary" type="button">Try it on</button>
+          <p class="privacy">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a5 5 0 0 0-5 5v3H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-1V7a5 5 0 0 0-5-5Zm-3 5a3 3 0 0 1 6 0v3H9V7Z"/></svg>
+            <span>Your camera is processed on this device only. No video or images are uploaded or stored.</span>
+          </p>
+        </div>
+      </section>
+
+      <section id="screen-loading" class="panel" hidden>
+        <div class="card center">
+          <div class="spinner" aria-hidden="true"></div>
+          <p id="loading-text" role="status">Loading…</p>
+        </div>
+      </section>
+
+      <section id="screen-error" class="panel" hidden>
+        <div class="card" role="alert">
+          <h2 id="error-title"></h2>
+          <p id="error-body"></p>
+          <button id="btn-retry" class="btn-primary" type="button">Try again</button>
+        </div>
+      </section>
+
+      <section id="screen-live" class="live" hidden>
+        <div id="stage" class="stage">
+          <canvas id="canvas" aria-label="Camera view with a virtual haircut and beard"></canvas>
+          <div id="hint" class="hint" hidden>Look at the camera</div>
+          <pre id="debug" class="debug" hidden></pre>
+          <button id="btn-close" class="btn-close" type="button" aria-label="Close try-on">✕</button>
+          <div class="live-privacy">🔒 Processed on your device · nothing is uploaded</div>
+          <div id="picker" class="picker"></div>
+        </div>
+      </section>
+      <video id="video" class="source-video" playsinline muted></video>
+    </main>
+  </body>
+</html>
