@@ -286,6 +286,73 @@
       ]
     },
     {
+      "id": "crop-3d",
+      "name": "Textured crop (3D)",
+      "category": "hair",
+      "modelUrl": "models/hair-crop-3d.glb",
+      "fit": {
+        "scale": 1,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "pitchDeg": 0
+      },
+      "variants": [
+        {
+          "id": "black",
+          "name": "Black",
+          "swatch": "#16120f",
+          "materials": {
+            "hair": {
+              "color": "#16120f"
+            }
+          }
+        },
+        {
+          "id": "dark-brown",
+          "name": "Dark brown",
+          "swatch": "#3a2416",
+          "materials": {
+            "hair": {
+              "color": "#3a2416"
+            }
+          }
+        },
+        {
+          "id": "chestnut",
+          "name": "Chestnut",
+          "swatch": "#6b3f22",
+          "materials": {
+            "hair": {
+              "color": "#6b3f22"
+            }
+          }
+        },
+        {
+          "id": "blonde",
+          "name": "Blonde",
+          "swatch": "#b08a55",
+          "materials": {
+            "hair": {
+              "color": "#b08a55"
+            }
+          }
+        },
+        {
+          "id": "grey",
+          "name": "Silver grey",
+          "swatch": "#8e8b88",
+          "materials": {
+            "hair": {
+              "color": "#8e8b88"
+            }
+          }
+        }
+      ]
+    },
+    {
       "id": "stubble",
       "name": "Stubble",
       "category": "beard",
@@ -477,6 +544,63 @@
         "widthMm": 100,
         "bridgeY": 0.8336
       },
+      "fit": {
+        "scale": 1,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "pitchDeg": 0
+      },
+      "variants": [
+        {
+          "id": "black",
+          "name": "Black",
+          "swatch": "#16120f",
+          "materials": {
+            "beard": {
+              "color": "#16120f"
+            }
+          }
+        },
+        {
+          "id": "dark-brown",
+          "name": "Dark brown",
+          "swatch": "#3a2416",
+          "materials": {
+            "beard": {
+              "color": "#3a2416"
+            }
+          }
+        },
+        {
+          "id": "ginger",
+          "name": "Ginger",
+          "swatch": "#8a4a24",
+          "materials": {
+            "beard": {
+              "color": "#8a4a24"
+            }
+          }
+        },
+        {
+          "id": "grey",
+          "name": "Grey",
+          "swatch": "#8e8b88",
+          "materials": {
+            "beard": {
+              "color": "#8e8b88"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "boxed-3d",
+      "name": "Boxed beard (3D)",
+      "category": "beard",
+      "modelUrl": "models/beard-boxed-3d.glb",
       "fit": {
         "scale": 1,
         "offset": {
