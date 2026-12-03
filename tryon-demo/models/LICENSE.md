@@ -10,3 +10,16 @@
 | `face_landmarker.task` | Google MediaPipe, https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task | Apache 2.0 |
 
 `widget/src/render/canonicalFace.ts` contains MediaPipe's canonical face model geometry (Apache 2.0, Google LLC).
+
+## Test-only assets (not CC0)
+
+These files were added for the owner's personal testing. They are NOT original or CC0:
+third-party sources with unknown or non-commercial licences. Do not reuse or redistribute;
+remove before any public or commercial launch.
+
+| File | Source |
+|---|---|
+| photo-aviator-black.png, photo-aviator-blue-mirror.png | Ray-Ban product photo (trademark visible), edited: arms removed, black lens recolour |
+| hair-short-photo.png, hair-afro-photo.png, hair-wavy-photo.png | pngwing / rawpixel downloads, background removed |
+| beard-long-photo.png, beard-full-photo.png | pngwing thumbnails, background removed and enlarged |
+| hair-afro-3d.glb | "Afro IV 3c hair.blend" (free download, licence unknown), rebuilt as a mesh |

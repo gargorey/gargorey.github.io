@@ -224,6 +224,41 @@
           "imageUrl": "models/photo-retro-cherry.png"
         }
       ]
+    },
+    {
+      "id": "aviator-photo",
+      "name": "Aviator (photo)",
+      "category": "glasses",
+      "fit": {
+        "scale": 1,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0.35
+        },
+        "pitchDeg": 0
+      },
+      "image": {
+        "url": "models/photo-aviator-black.png",
+        "widthMm": 138,
+        "bridgeY": 0.19
+      },
+      "variants": [
+        {
+          "id": "black",
+          "name": "Black",
+          "swatch": "#111114",
+          "materials": {},
+          "imageUrl": "models/photo-aviator-black.png"
+        },
+        {
+          "id": "blue-mirror",
+          "name": "Blue mirror",
+          "swatch": "#3fb6e6",
+          "materials": {},
+          "imageUrl": "models/photo-aviator-blue-mirror.png"
+        }
+      ]
     }
   ]
 }

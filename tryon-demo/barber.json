@@ -652,6 +652,198 @@
           }
         }
       ]
+    },
+    {
+      "id": "short-photo",
+      "name": "Short (photo)",
+      "category": "hair",
+      "fit": {
+        "scale": 1,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "pitchDeg": 0
+      },
+      "image": {
+        "url": "models/hair-short-photo.png",
+        "widthMm": 220,
+        "bridgeY": 0.743
+      },
+      "variants": [
+        {
+          "id": "natural",
+          "name": "Natural",
+          "swatch": "#111114",
+          "materials": {}
+        },
+        {
+          "id": "jet-black",
+          "name": "Jet black",
+          "swatch": "#111114",
+          "materials": {
+            "hair": {
+              "color": "#111114"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "wavy-photo",
+      "name": "Wavy (photo)",
+      "category": "hair",
+      "fit": {
+        "scale": 1,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "pitchDeg": 0
+      },
+      "image": {
+        "url": "models/hair-wavy-photo.png",
+        "widthMm": 220,
+        "bridgeY": 0.45
+      },
+      "variants": [
+        {
+          "id": "natural",
+          "name": "Natural",
+          "swatch": "#111114",
+          "materials": {}
+        }
+      ]
+    },
+    {
+      "id": "afro-photo",
+      "name": "Afro (photo)",
+      "category": "hair",
+      "fit": {
+        "scale": 1,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "pitchDeg": 0
+      },
+      "image": {
+        "url": "models/hair-afro-photo.png",
+        "widthMm": 260,
+        "bridgeY": 0.48
+      },
+      "variants": [
+        {
+          "id": "natural",
+          "name": "Natural",
+          "swatch": "#111114",
+          "materials": {}
+        }
+      ]
+    },
+    {
+      "id": "afro-3d",
+      "name": "Afro (3D)",
+      "category": "hair",
+      "modelUrl": "models/hair-afro-3d.glb",
+      "fit": {
+        "scale": 1,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "pitchDeg": 0
+      },
+      "variants": [
+        {
+          "id": "black",
+          "name": "Black",
+          "swatch": "#16120f",
+          "materials": {
+            "hair": {
+              "color": "#16120f"
+            }
+          }
+        },
+        {
+          "id": "dark-brown",
+          "name": "Dark brown",
+          "swatch": "#3a2416",
+          "materials": {
+            "hair": {
+              "color": "#3a2416"
+            }
+          }
+        },
+        {
+          "id": "auburn",
+          "name": "Auburn",
+          "swatch": "#6b2f1a",
+          "materials": {
+            "hair": {
+              "color": "#6b2f1a"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "long-beard-photo",
+      "name": "Long beard (photo)",
+      "category": "beard",
+      "fit": {
+        "scale": 1,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "pitchDeg": 0
+      },
+      "image": {
+        "url": "models/beard-long-photo.png",
+        "widthMm": 180,
+        "bridgeY": 0.8
+      },
+      "variants": [
+        {
+          "id": "natural",
+          "name": "Natural",
+          "swatch": "#111114",
+          "materials": {}
+        }
+      ]
+    },
+    {
+      "id": "full-beard-photo",
+      "name": "Full beard (photo)",
+      "category": "beard",
+      "fit": {
+        "scale": 1,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "pitchDeg": 0
+      },
+      "image": {
+        "url": "models/beard-full-photo.png",
+        "widthMm": 170,
+        "bridgeY": 0.9
+      },
+      "variants": [
+        {
+          "id": "natural",
+          "name": "Natural",
+          "swatch": "#111114",
+          "materials": {}
+        }
+      ]
     }
   ]
 }
